@@ -13,8 +13,8 @@ description = [[
 ]]
 author = "Custom Mod"
 api_version = 10
-icon_atlas = "modicon.xml"
-icon = "modicon.tex"
+-- icon_atlas = "modicon.xml"
+-- icon = "modicon.tex"
 all_clients_require_mod = false
 client_only_mod = false
 dst_compatible = true

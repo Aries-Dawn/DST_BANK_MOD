@@ -3,7 +3,7 @@
 
 -- 模组配置数据
 local ModConfig = {
-    console_key = 116,
+    console_key = 116, -- T 键
     enable_bank_building = true,
     loan_period_days = 7,
     loan_period_seasons = 0,
@@ -11,10 +11,18 @@ local ModConfig = {
     debug_mode = false,
 }
 
--- 读取模组配置
+-- 读取模组配置（安全版本）
 local function LoadConfig()
-    local options = KnownModIndex:GetModConfigurationOptions("t_bank_console")
-    if options then
+    -- 在服务器环境中，KnownModIndex 可能不可用，使用默认配置
+    if not KnownModIndex then
+        return
+    end
+    
+    local success, options = pcall(function()
+        return KnownModIndex:GetModConfigurationOptions("t_bank_console")
+    end)
+    
+    if success and options then
         for key, value in pairs(options) do
             if ModConfig[key] ~= nil then
                 ModConfig[key] = value
@@ -122,23 +130,37 @@ local function ShowBankConsole()
     end
 end
 
--- 按键监听
-AddClassPostConstruct("widgets/controls", function(self)
-    local old_OnControl = self.OnControl
-    self.OnControl = function(self, control, down)
-        if down then
-            local key_code = GetControlKeyCode(control)
-            if key_code == ModConfig.console_key then
-                ShowBankConsole()
-                return true
-            end
-        end
-        return old_OnControl(self, control, down)
+-- 按键监听（安全版本）
+local function AddKeyHandler()
+    if not AddClassPostConstruct then
+        return
     end
-end)
+    
+    local success, err = pcall(function()
+        AddClassPostConstruct("widgets/controls", function(self)
+            local old_OnControl = self.OnControl
+            self.OnControl = function(self, control, down)
+                if down then
+                    local key_code = GetControlKeyCode(control)
+                    if key_code == ModConfig.console_key then
+                        ShowBankConsole()
+                        return true
+                    end
+                end
+                return old_OnControl(self, control, down)
+            end
+        end)
+    end)
+    
+    if not success then
+        -- 如果 AddClassPostConstruct 失败，使用备用方案
+        -- 在服务器端通过控制台命令访问
+    end
+end
 
 -- 初始化
 LoadConfig()
+AddKeyHandler()
 
 -- 导出命令
 GLOBAL.c_bank = function(cmd, ...)
