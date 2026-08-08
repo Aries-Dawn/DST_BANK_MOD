@@ -11,26 +11,6 @@ local ModConfig = {
     debug_mode = false,
 }
 
--- 读取模组配置（安全版本）
-local function LoadConfig()
-    -- 在服务器环境中，KnownModIndex 可能不可用，使用默认配置
-    if not KnownModIndex then
-        return
-    end
-    
-    local success, options = pcall(function()
-        return KnownModIndex:GetModConfigurationOptions("t_bank_console")
-    end)
-    
-    if success and options then
-        for key, value in pairs(options) do
-            if ModConfig[key] ~= nil then
-                ModConfig[key] = value
-            end
-        end
-    end
-end
-
 -- 调试输出
 local function Debug(str)
     if ModConfig.debug_mode and ThePlayer then
@@ -113,16 +93,18 @@ local function ShowBankConsole()
     if not data then return end
     
     local info = string.format(
-        "===== Bank Console =====\n" ..
-        "Currency: %d\n" ..
-        "Credit: %d\n" ..
-        "Max Loan: %d\n" ..
-        "Loans: %d\n" ..
+        "===== 银行控制台 =====\n" ..
+        "饥分：%d\n" ..
+        "信用积分：%d\n" ..
+        "最高贷款：%d\n" ..
+        "当前贷款数：%d\n" ..
+        "会员等级：%d\n" ..
         "======================",
         data.currency,
         data.credit_score,
         data.max_loan,
-        #data.loans
+        #data.loans,
+        data.member_level
     )
     
     if player.components.talker then
@@ -130,37 +112,20 @@ local function ShowBankConsole()
     end
 end
 
--- 按键监听（安全版本）
-local function AddKeyHandler()
-    if not AddClassPostConstruct then
-        return
-    end
-    
-    local success, err = pcall(function()
-        AddClassPostConstruct("widgets/controls", function(self)
-            local old_OnControl = self.OnControl
-            self.OnControl = function(self, control, down)
-                if down then
-                    local key_code = GetControlKeyCode(control)
-                    if key_code == ModConfig.console_key then
-                        ShowBankConsole()
-                        return true
-                    end
-                end
-                return old_OnControl(self, control, down)
+-- 按键监听 - 使用标准饥荒 API
+AddClassPostConstruct("widgets/controls", function(self)
+    local old_OnControl = self.OnControl
+    self.OnControl = function(self, control, down)
+        if down then
+            local key_code = GetControlKeyCode(control)
+            if key_code == ModConfig.console_key then
+                ShowBankConsole()
+                return true
             end
-        end)
-    end)
-    
-    if not success then
-        -- 如果 AddClassPostConstruct 失败，使用备用方案
-        -- 在服务器端通过控制台命令访问
+        end
+        return old_OnControl(self, control, down)
     end
-end
-
--- 初始化
-LoadConfig()
-AddKeyHandler()
+end)
 
 -- 导出命令
 GLOBAL.c_bank = function(cmd, ...)
@@ -174,7 +139,7 @@ GLOBAL.c_bank = function(cmd, ...)
         data.currency = data.currency + amount
         return "Added " .. amount .. ", balance: " .. data.currency
     elseif cmd == "info" then
-        return "Currency: " .. data.currency .. ", Credit: " .. data.credit_score
+        return "饥分：" .. data.currency .. ", 信用：" .. data.credit_score
     elseif cmd == "loan" then
         local amount = tonumber(...) or 100
         local success, msg = BankSystem.ApplyLoan(player, amount)
