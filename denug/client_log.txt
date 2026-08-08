@@ -1,0 +1,1428 @@
+[00:00:00]: 
+System Memory:
+	Memory Load: 75%
+	Available Physical Memory: 7940m/31876m
+	Available Page File: 18414m/53380m
+	Available Virtual Memory: 134213452m/134217727m
+	Available Extended Virtual Memory: 0m
+[00:00:00]: 
+Process Memory:
+	Peak Working Set Size: 38m
+	Working Set Size: 38m
+	Quota Peak Page Pool Usage: 262k
+	Quota Page Pool Usage: 259k
+	Quota Peak Non Paged Pool Usage:18k
+	Quota Non Paged Pool Usage: 18k
+	Page File Usage: 6m
+	Peak Page File Usage: 6m
+[00:00:00]: PersistRootStorage is now APP:Klei//DoNotStarveTogether/ 
+[00:00:00]: Starting Up
+[00:00:00]: Version: 740477
+[00:00:00]: Current time: Sat Aug 08 13:02:33 2026
+
+[00:00:00]: Don't Starve Together: 740477 WIN32_STEAM
+[00:00:00]: Build Date: 4213
+[00:00:00]: Mode: 64-bit
+[00:00:00]: Parsing command line
+[00:00:00]: Command Line Arguments: 
+[00:00:00]: Initializing distribution platform
+[00:00:00]: Initializing Minidump handler
+[00:00:00]: ....Done
+[00:00:00]: Steam AppBuildID: 24080983
+[00:00:00]: ....Done
+[00:00:00]: PersistUserStorage is now APP:Klei//DoNotStarveTogether/1218855623/ 
+[00:00:00]: Fixing DPI
+[00:00:00]: ...Done
+[00:00:00]: THREAD - started 'GAClient' (15272)
+[00:00:00]: CurlRequestManager::ClientThread::Main()
+[00:00:00]: ProfileIndex:0.39
+[00:00:00]: Mounting file system databundles/klump.zip successful.
+[00:00:00]: Mounting file system databundles/shaders.zip successful.
+[00:00:00]: Mounting file system databundles/fonts.zip successful.
+[00:00:00]: Mounting file system databundles/anim_dynamic.zip successful.
+[00:00:00]: Mounting file system databundles/bigportraits.zip successful.
+[00:00:00]: Mounting file system databundles/images.zip successful.
+[00:00:00]: Mounting file system databundles/scripts.zip successful.
+[00:00:00]: THREAD - started 'IC' (43188)
+[00:00:00]: Texture Streaming: ENABLED
+[00:00:00]: Small Textures: DISABLED
+[00:00:00]: Threaded Renderer: ENABLED
+[00:00:01]: THREAD - started 'SimUpdateThread' (44664)
+[00:00:01]: THREAD - started 'RenderThread' (38008)
+[00:00:01]: [Connect] PendingConnection::Reset(true)
+[00:00:01]: Platform: 1
+[00:00:01]: Network tick rate: U=15(2), D=0
+[00:00:01]: Authorized application D:\SteamLibrary\steamapps\common\Don't Starve Together\bin64\dontstarve_steam_x64.exe is enabled in the firewall.
+[00:00:01]: WindowsFirewall - Application already authorized
+[00:00:01]: THREAD - started 'StreamInput' (44912)
+[00:00:01]: loaded ping_cache
+[00:00:01]: Offline user ID: OU_76561199179121351
+[00:00:01]: Cached userid loaded:
+[00:00:01]: SteamID: 76561199179121351
+[00:00:01]: Checked cloud IDs - success: TRUE - 0
+[00:00:01]: THREAD - started 'AsynTextureLoadthread' (41224)
+[00:00:01]: THREAD - started 'AsynTextureLoadthread' (40340)
+[00:00:01]: HardwareStats:
+  OS                        
+    name                      Microsoft Windows 11 专业工作站版
+    version                   10.0.26200
+    platformSpecific          SP 0.0
+    architecture              64 位
+  CPU                       
+    clockSpeed                4700
+    name                      AMD Ryzen 7 9800X3D 8-Core Processor           
+    manufacturer              AuthenticAMD
+    numCores                  8
+    features                  SSE,SSE2,SSE3,SSSE3,SSE41,SSE42,AVX
+  RAM                       
+    megsOfRam                 32768
+  GPU                       
+    megsOfRam                 4095
+    videoModeDescription      2560 x 1440 x 4294967296 种颜色
+    name                      NVIDIA GeForce RTX 3070
+    driverVersion             32.0.15.9636
+    driverDate                20260423000000.000000-000
+    refreshRate               144
+
+[00:00:01]: cGame::InitializeOnMainThread
+[00:00:01]: WindowManager::Initialize
+[00:00:01]: CreateWindow: Requesting 2560,1440 - 5/6/5 - -1/-1/-1 - 0
+[00:00:01]: CreateEGLContext: 12 configs found
+[00:00:01]:      0: 8/8/8 -  0/ 0/ 0 - 0
+[00:00:01]:      1: 8/8/8 -  0/16/ 0 - 0
+[00:00:01]:      2: 8/8/8 -  0/24/ 0 - 0
+[00:00:01]:      3: 8/8/8 -  0/24/ 8 - 0
+[00:00:01]:      4: 5/5/5 -  0/ 0/ 0 - 0
+[00:00:01]:      5: 5/5/5 -  0/16/ 0 - 0
+[00:00:01]:      6: 5/5/5 -  0/24/ 0 - 0
+[00:00:01]:      7: 5/5/5 -  0/24/ 8 - 0
+[00:00:01]:      8: 8/8/8 -  8/ 0/ 0 - 0
+[00:00:01]:      9: 8/8/8 -  8/16/ 0 - 0
+[00:00:01]:     10: 8/8/8 -  8/24/ 0 - 0
+[00:00:01]:     11: 8/8/8 -  8/24/ 8 - 0
+[00:00:01]: WindowManager::SetFullscreen(0, 2560, 1440, 60)
+[00:00:02]: GLInfo
+[00:00:02]: ~~~~~~
+[00:00:02]: GL_VENDOR: Google Inc.
+[00:00:02]: GL_RENDERER: ANGLE (NVIDIA GeForce RTX 3070)
+[00:00:02]: GL_VERSION: OpenGL ES 2.0 (ANGLE 1.0.0.2249)
+[00:00:02]: GL_SHADING_LANGUAGE_VERSION: OpenGL ES GLSL ES 1.00 (ANGLE 1.0.0.2249)
+[00:00:02]: OpenGL extensions (21, 21):
+[00:00:02]: GL_ANGLE_depth_texture
+[00:00:02]: GL_ANGLE_framebuffer_blit
+[00:00:02]: GL_ANGLE_framebuffer_multisample
+[00:00:02]: GL_ANGLE_instanced_arrays
+[00:00:02]: GL_ANGLE_pack_reverse_row_order
+[00:00:02]: GL_ANGLE_texture_compression_dxt3
+[00:00:02]: GL_ANGLE_texture_compression_dxt5
+[00:00:02]: GL_ANGLE_texture_usage
+[00:00:02]: GL_ANGLE_translated_shader_source
+[00:00:02]: GL_EXT_read_format_bgra
+[00:00:02]: GL_EXT_robustness
+[00:00:02]: GL_EXT_texture_compression_dxt1
+[00:00:02]: GL_EXT_texture_format_BGRA8888
+[00:00:02]: GL_EXT_texture_storage
+[00:00:02]: GL_OES_get_program_binary
+[00:00:02]: GL_OES_packed_depth_stencil
+[00:00:02]: GL_OES_rgb8_rgba8
+[00:00:02]: GL_OES_standard_derivatives
+[00:00:02]: GL_OES_texture_float_linear
+[00:00:02]: GL_OES_texture_half_float_linear
+[00:00:02]: GL_OES_texture_npot
+[00:00:02]: GL_MAX_TEXTURE_SIZE = 16384
+[00:00:02]: GL_MAX_TEXTURE_IMAGE_UNITS = 16
+[00:00:02]: GL_MAX_RENDERBUFFER_SIZE = 16384
+[00:00:02]: GL_MAX_VIEWPORT_DIMS = 16384, 16384
+[00:00:02]: GL_MAX_VARYING_VECTORS = 10
+[00:00:02]: GL_MAX_VERTEX_ATTRIBS = 16
+[00:00:02]: GL_MAX_VERTEX_UNIFORM_VECTORS = 254
+[00:00:02]: GL_MAX_VERTEX_TEXTURE_IMAGE_UNITS = 4
+[00:00:02]: GL_MAX_FRAGMENT_UNIFORM_VECTORS = 221
+[00:00:02]: THREAD - started 'WindowsInputManager' (8456)
+[00:00:02]: 4 compressed texture formats
+[00:00:02]: texture format 0x83f0
+[00:00:02]: texture format 0x83f1
+[00:00:02]: texture format 0x83f2
+[00:00:02]: texture format 0x83f3
+[00:00:02]: Renderer initialize: Okay
+[00:00:02]: AnimManager initialize: Okay
+[00:00:02]: Buffers initialize: Okay
+[00:00:02]: cDontStarveGame::DoGameSpecificInitialize()
+[00:00:02]: GameSpecific initialize: Okay
+[00:00:02]: cGame::StartPlaying
+[00:00:03]: AppVersion::GetArchitecture() x64
+[00:00:03]: LOADING LUA
+[00:00:03]: DoLuaFile scripts/main.lua
+[00:00:03]: DoLuaFile loading buffer scripts/main.lua
+[00:00:03]: Translator:LoadPOFile - loading file: scripts/languages/chinese_s.po	
+[00:00:04]:   taskgrouplist:	default	联机版	
+[00:00:04]:   taskgrouplist:	classic	经典	
+[00:00:04]:   taskgrouplist:	cave_default	地下	
+[00:00:04]:   taskgrouplist:	lavaarena_taskset	熔炉	
+[00:00:04]:   taskgrouplist:	quagmire_taskset	暴食	
+[00:00:04]: Running main.lua
+	
+[00:00:04]: loaded modindex	
+[00:00:04]: WARNING: icon paths for mod workshop-3452907445 (近期bug修复(简易血条已无需该补丁)) are not valid. Got icon_atlas="modicon.xml" and icon="modicon.tex".
+Please ensure that these point to valid files in your mod folder, or else comment out those lines from your modinfo.lua.	
+[00:00:04]: ModIndex: Beginning normal load sequence.
+	
+[00:00:04]: ModIndex:GetModsToLoad inserting moddir, 	HXCB_Bank	
+[00:00:04]: Could not load mod_config_data/modconfiguration_HXCB_Bank	
+[00:00:04]: Loading mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜) Version:10.95	
+[00:00:04]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	Loading modworldgenmain.lua	
+[00:00:04]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:00:04]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	Loading modmain.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/start.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/preload.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/1.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/2.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/85.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/3.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/4.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/5.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/6.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/7.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/8.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/9.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/10.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/11.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/12.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/13.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/14.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/15.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/16.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/17.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/18.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/19.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/20.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/21.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/22.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/23.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/24.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/25.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/26.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/27.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/28.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/29.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/30.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/31.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/32.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/34.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/36.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/37.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/38.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/39.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/40.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/41.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/42.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/43.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/44.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/45.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/46.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/47.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/48.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/49.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/50.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/51.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/52.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/53.lua	
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/54.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/55.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/56.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/57.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/58.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/59.lua	
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/60.lua	
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/61.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/62.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/63.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/64.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/65.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/66.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/67.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/68.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/69.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/70.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/71.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/72.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/73.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/74.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/75.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/76.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/77.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/78.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/79.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/80.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/81.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/82.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/83.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/84.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/86.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/87.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/88.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/89.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/90.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/91.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/92.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/93.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/94.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/95.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/96.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/97.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/98.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/thanks.lua	
+[00:00:04]: modimport: ../mods/HXCB_Bank/modtable/end.lua	
+[00:00:04]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:00:09]: LOADING LUA SUCCESS
+[00:00:09]: PlayerDeaths loaded morgue	6267	
+[00:00:09]: PlayerHistory loaded player_history (v2) len:1108	
+[00:00:09]: ServerPreferences loaded server_preferences	2	
+[00:00:09]: ConsoleScreenSettings loaded consolescreen	803	
+[00:00:09]: bloom_enabled	true	
+[00:00:09]: EnableShadeRenderer: 	true	
+[00:00:09]: loaded shardsaveindex	
+[00:00:09]: OnFilesLoaded()	
+[00:00:09]: OnUpdatePurchaseStateComplete	
+[00:00:09]: Klump load on boot started.	
+[00:00:09]: Klump files loaded: 	0	
+[00:00:11]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	Registering prefabs	
+[00:00:11]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	  Registering prefab file: prefabs/hrange	
+[00:00:11]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	    hrange	
+[00:00:11]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	  Registering prefab file: prefabs/harrow	
+[00:00:11]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	    harrow	
+[00:00:11]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	  Registering prefab file: prefabs/hminisign	
+[00:00:11]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	    hminisign	
+[00:00:11]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	  Registering prefab file: prefabs/hgrid	
+[00:00:11]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	    hgrid	
+[00:00:11]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	  Registering prefab file: prefabs/hfloorkit	
+[00:00:11]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	    hfloorkit	
+[00:00:11]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	  Registering default mod prefab	
+[00:00:11]: 	Load FE	
+[00:00:11]: 	Load FE: done	
+[00:00:11]: THREAD - started 'FilesExistAsyncThread' (36724)
+[00:00:11]: FilesExistAsyncThread started (29097 files)...
+[00:00:11]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/1218855623/client_save/blocklist.txt (Failure)
+[00:00:11]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/1218855623/client_save/adminlist.txt (Success)
+[00:00:11]: OnLoadUserIdList: APP:Klei//DoNotStarveTogether/1218855623/client_save/whitelist.txt (Failure)
+[00:00:11]: [MOTD] Downloading info from	https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=CN&lang=schinese&version=740477	
+[00:00:11]: Check for write access: TRUE
+[00:00:11]: Check for read access: TRUE
+[00:00:11]: Available disk space for save files: 1525534 MB
+[00:00:11]: ModIndex: Load sequence finished successfully.	
+[00:00:11]: Reset() returning
+[00:00:11]: Do AutoLogin	
+[00:00:11]: [Steam] Auth Session Ticket requested...
+[00:00:12]: [Steam] Got Auth Session Ticket
+[00:00:12]: [MOTD] Done Loading.	
+[00:00:12]: ... FilesExistAsyncThread complete
+[00:00:14]: [200] Account Communication Success (3)
+[00:00:14]: Logging in as KU_iJIpbbFH
+[00:00:15]: There is no active event to get the status of.
+[00:00:15]: [DLCS] 0, 2132800:0, 1338540:0, 1485060:0, 2236180:0, 282470:0, 840750:0, 1558300:0, 1205500:0, 1084430:0, 1289760:0, 1899050:0, 1051700:0, 3155070:0, 1205501:0, 981701:0, 840770:0, 1167510:0, 1447360:0, 981700:0, 840760:0, 382560:0, 1694780:0, 1874370:0, 798750:0, 1522880:0, 1230830:1:1, 1710241:0, 457140:1:1, 1172860:0, 1272440:0, 1710240:0, 2241030:0, 2711510:0, 3373370:0, 4211520:0, 393010:0, 987340:0, 2058281:0, 962960:0, 1167330:0, 2170670:0, 2058280:0, 798740:0, 2170671:0, 1612410:0, 1836630:0, 2769680:0, 3373360:0, 974740:0, 1698560:0, 2377640:0, 2007370:0, 712640:0, 981702:0
+[00:00:16]: could not load pending_keyvalues_prod
+[00:00:17]: loaded inventory_cache_prod
+[00:00:17]: using inventory state token from cached file
+[00:00:20]: saved APP:Klei//DoNotStarveTogether/1218855623/client_save/inventory_cache_prod
+[00:00:20]: saved APP:Klei//DoNotStarveTogether/1218855623/client_save/inventory_cache_prod_sig
+[00:00:21]: [Workshop] ItemQuery got this many results: 50, matching: 133
+[00:00:21]: [Workshop] ModQuery got 50 results
+[00:00:21]: [Workshop] ModQuery queued to download IDs: 3771262720 3742036118 3733666701 3703272454 3670591403 3494616167 3487625569 3487273531 3485366151 3480275368 3476554880 3452907445 3439927311 3436020204 3422163939 3382938080 3361615927 3361016346 3353852416 3343873962 3342856488 3332053190 3289112324 3285344272 3255665500 3210773634 3161120380 3161119380 3161117403 3138571948 3050607025 3046680574 3044756151 3021493977 2989714781 2986194136 2979177306 2970335028 2968712975 2946486855 2928810007 2928652892 2926855182 2920845905 2906717350 2890376601 2847908822 2845410726 2845021470 2843221585
+[00:00:21]: [Workshop] ItemQuery got this many results: 50, matching: 133
+[00:00:21]: [Workshop] ModQuery got 50 results
+[00:00:21]: [Workshop] ModQuery skipping bad result: 9, ID: 2677941670
+[00:00:21]: [Workshop] ModQuery queued to download IDs: 2823458540 2813762558 2798599672 2791452067 2784715091 2774093373 2764346098 2751937554 2720256167 2713019887 2701147168 2678434617 2664453057 2640633154 2596437132 2580190251 2578151314 2571443104 2528036914 2510473186 2505341606 2384660166 2325441848 2302837868 2287303119 2260439333 2208128427 2189004162 2120828635 2115943953 2111490085 2078243581 2039181790 1998081438 1991746508 1910111177 1909182187 1852559465 1842815215 1699194522 1638724235 1595631294 1583765151 1477445131 1392778117 1378549454 1365141672 1296663404 1289779251
+[00:00:22]: [Workshop] ItemQuery got this many results: 33, matching: 133
+[00:00:22]: [Workshop] ModQuery got 33 results
+[00:00:22]: [Workshop] ModQuery queued to download IDs: 1271089343 1207269058 1185229307 1085586145 956206484 949808360 837284509 831523966 785295023 780009141 727774324 699175387 661253977 623749604 604761020 569043634 466732225 462434129 458587300 378160973 376333686 375859599 375850593 374550642 367546858 366676924 362175979 358749986 356930882 352373173 351325790 347079953 345692228
+[00:00:22]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:00:22]: [Workshop] ItemQuery finished downloading everything
+[00:00:23]: [Workshop] ItemQuery got this many results: 50, matching: 133
+[00:00:23]: [Workshop] ModQuery got 50 results
+[00:00:23]: [Workshop] ModQuery queued to download IDs: 3771262720 3742036118 3733666701 3703272454 3670591403 3494616167 3487625569 3487273531 3485366151 3480275368 3476554880 3452907445 3439927311 3436020204 3422163939 3382938080 3361615927 3361016346 3353852416 3343873962 3342856488 3332053190 3289112324 3285344272 3255665500 3210773634 3161120380 3161119380 3161117403 3138571948 3050607025 3046680574 3044756151 3021493977 2989714781 2986194136 2979177306 2970335028 2968712975 2946486855 2928810007 2928652892 2926855182 2920845905 2906717350 2890376601 2847908822 2845410726 2845021470 2843221585
+[00:00:23]: [Workshop] ItemQuery got this many results: 50, matching: 133
+[00:00:23]: [Workshop] ModQuery got 50 results
+[00:00:23]: [Workshop] ModQuery skipping bad result: 9, ID: 2677941670
+[00:00:23]: [Workshop] ModQuery queued to download IDs: 2823458540 2813762558 2798599672 2791452067 2784715091 2774093373 2764346098 2751937554 2720256167 2713019887 2701147168 2678434617 2664453057 2640633154 2596437132 2580190251 2578151314 2571443104 2528036914 2510473186 2505341606 2384660166 2325441848 2302837868 2287303119 2260439333 2208128427 2189004162 2120828635 2115943953 2111490085 2078243581 2039181790 1998081438 1991746508 1910111177 1909182187 1852559465 1842815215 1699194522 1638724235 1595631294 1583765151 1477445131 1392778117 1378549454 1365141672 1296663404 1289779251
+[00:00:23]: [Workshop] ItemQuery got this many results: 33, matching: 133
+[00:00:23]: [Workshop] ModQuery got 33 results
+[00:00:23]: [Workshop] ModQuery queued to download IDs: 1271089343 1207269058 1185229307 1085586145 956206484 949808360 837284509 831523966 785295023 780009141 727774324 699175387 661253977 623749604 604761020 569043634 466732225 462434129 458587300 378160973 376333686 375859599 375850593 374550642 367546858 366676924 362175979 358749986 356930882 352373173 351325790 347079953 345692228
+[00:00:23]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:00:23]: [Workshop] ItemQuery finished downloading everything
+[00:00:25]: Getting top mod details...
+[00:00:25]: Frontend-Unloading mod 'all'.	
+[00:00:25]: ../mods/DST-LoanMod/modicon.tex - H��H�\$0H�� _�����������H�\$WH�� H��� is not a valid Klei texture.
+[00:00:25]: Could not load texture ../mods/DST-LoanMod/modicon.tex
+[00:00:25]: ../mods/DST-LoanMod/modicon.tex - H��H�\$0H�� _�����������H�\$WH�� H��� is not a valid Klei texture.
+[00:00:25]: Could not load texture ../mods/DST-LoanMod/modicon.tex
+[00:00:25]: GOT top mod details...50
+[00:00:25]: [Workshop] ItemQuery got this many results: 50, matching: 133
+[00:00:25]: [Workshop] ModQuery got 50 results
+[00:00:25]: [Workshop] ModQuery queued to download IDs: 3771262720 3742036118 3733666701 3703272454 3670591403 3494616167 3487625569 3487273531 3485366151 3480275368 3476554880 3452907445 3439927311 3436020204 3422163939 3382938080 3361615927 3361016346 3353852416 3343873962 3342856488 3332053190 3289112324 3285344272 3255665500 3210773634 3161120380 3161119380 3161117403 3138571948 3050607025 3046680574 3044756151 3021493977 2989714781 2986194136 2979177306 2970335028 2968712975 2946486855 2928810007 2928652892 2926855182 2920845905 2906717350 2890376601 2847908822 2845410726 2845021470 2843221585
+[00:00:25]: [Workshop] ItemQuery got this many results: 50, matching: 133
+[00:00:25]: [Workshop] ModQuery got 50 results
+[00:00:25]: [Workshop] ModQuery skipping bad result: 9, ID: 2677941670
+[00:00:25]: [Workshop] ModQuery queued to download IDs: 2823458540 2813762558 2798599672 2791452067 2784715091 2774093373 2764346098 2751937554 2720256167 2713019887 2701147168 2678434617 2664453057 2640633154 2596437132 2580190251 2578151314 2571443104 2528036914 2510473186 2505341606 2384660166 2325441848 2302837868 2287303119 2260439333 2208128427 2189004162 2120828635 2115943953 2111490085 2078243581 2039181790 1998081438 1991746508 1910111177 1909182187 1852559465 1842815215 1699194522 1638724235 1595631294 1583765151 1477445131 1392778117 1378549454 1365141672 1296663404 1289779251
+[00:00:25]: [Workshop] ItemQuery got this many results: 33, matching: 133
+[00:00:25]: [Workshop] ModQuery got 33 results
+[00:00:25]: [Workshop] ModQuery queued to download IDs: 1271089343 1207269058 1185229307 1085586145 956206484 949808360 837284509 831523966 785295023 780009141 727774324 699175387 661253977 623749604 604761020 569043634 466732225 462434129 458587300 378160973 376333686 375859599 375850593 374550642 367546858 366676924 362175979 358749986 356930882 352373173 351325790 347079953 345692228
+[00:00:25]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:00:25]: [Workshop] ItemQuery finished downloading everything
+[00:00:26]: [Workshop] ItemQuery got this many results: 50, matching: 133
+[00:00:26]: [Workshop] ModQuery got 50 results
+[00:00:26]: [Workshop] ModQuery queued to download IDs: 3771262720 3742036118 3733666701 3703272454 3670591403 3494616167 3487625569 3487273531 3485366151 3480275368 3476554880 3452907445 3439927311 3436020204 3422163939 3382938080 3361615927 3361016346 3353852416 3343873962 3342856488 3332053190 3289112324 3285344272 3255665500 3210773634 3161120380 3161119380 3161117403 3138571948 3050607025 3046680574 3044756151 3021493977 2989714781 2986194136 2979177306 2970335028 2968712975 2946486855 2928810007 2928652892 2926855182 2920845905 2906717350 2890376601 2847908822 2845410726 2845021470 2843221585
+[00:00:26]: [Workshop] ItemQuery got this many results: 50, matching: 133
+[00:00:26]: [Workshop] ModQuery got 50 results
+[00:00:26]: [Workshop] ModQuery skipping bad result: 9, ID: 2677941670
+[00:00:26]: [Workshop] ModQuery queued to download IDs: 2823458540 2813762558 2798599672 2791452067 2784715091 2774093373 2764346098 2751937554 2720256167 2713019887 2701147168 2678434617 2664453057 2640633154 2596437132 2580190251 2578151314 2571443104 2528036914 2510473186 2505341606 2384660166 2325441848 2302837868 2287303119 2260439333 2208128427 2189004162 2120828635 2115943953 2111490085 2078243581 2039181790 1998081438 1991746508 1910111177 1909182187 1852559465 1842815215 1699194522 1638724235 1595631294 1583765151 1477445131 1392778117 1378549454 1365141672 1296663404 1289779251
+[00:00:26]: [Workshop] ItemQuery got this many results: 33, matching: 133
+[00:00:26]: [Workshop] ModQuery got 33 results
+[00:00:26]: [Workshop] ModQuery queued to download IDs: 1271089343 1207269058 1185229307 1085586145 956206484 949808360 837284509 831523966 785295023 780009141 727774324 699175387 661253977 623749604 604761020 569043634 466732225 462434129 458587300 378160973 376333686 375859599 375850593 374550642 367546858 366676924 362175979 358749986 356930882 352373173 351325790 347079953 345692228
+[00:00:26]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:00:26]: [Workshop] ItemQuery finished downloading everything
+[00:00:34]: [IPC] Signal 'DST_Master_Starting' created  #0000000000000E40
+[00:00:34]: [IPC] Clearing pending signals #0000000000000E40...
+[00:00:34]: [IPC] Registering handler for signal #0000000000000E40
+[00:00:34]: [IPC] Handle #0000000000000E40 added to the Eventhandles
+[00:00:34]: [IPC] Signal 'DST_Master_WorldGen' created  #0000000000000E44
+[00:00:34]: [IPC] Clearing pending signals #0000000000000E44...
+[00:00:34]: [IPC] Registering handler for signal #0000000000000E44
+[00:00:34]: [IPC] Handle #0000000000000E44 added to the Eventhandles
+[00:00:34]: [IPC] Signal 'DST_Master_Ready' created  #0000000000000E48
+[00:00:34]: [IPC] Clearing pending signals #0000000000000E48...
+[00:00:34]: [IPC] Registering handler for signal #0000000000000E48
+[00:00:34]: [IPC] Handle #0000000000000E48 added to the Eventhandles
+[00:00:34]: [IPC] Signal 'DST_Master_ErrPort' created  #0000000000000E4C
+[00:00:34]: [IPC] Clearing pending signals #0000000000000E4C...
+[00:00:34]: [IPC] Registering handler for signal #0000000000000E4C
+[00:00:34]: [IPC] Handle #0000000000000E4C added to the Eventhandles
+[00:00:34]: [IPC] Signal 'DST_Master_ErrStartup' created  #0000000000000E50
+[00:00:34]: [IPC] Clearing pending signals #0000000000000E50...
+[00:00:34]: [IPC] Registering handler for signal #0000000000000E50
+[00:00:34]: [IPC] Handle #0000000000000E50 added to the Eventhandles
+[00:00:34]: [IPC] Signal 'DST_Master_Kill' created  #0000000000000E58
+[00:00:34]: [IPC] Clearing pending signals #0000000000000E58...
+[00:00:34]: [IPC] Signal 'DST_Master_ShutdownNoSave' created  #0000000000000E54
+[00:00:34]: [IPC] Clearing pending signals #0000000000000E54...
+[00:00:35]: [IPC] Signal 'DST_Secondary_Starting' created  #0000000000000C70
+[00:00:35]: [IPC] Clearing pending signals #0000000000000C70...
+[00:00:35]: [IPC] Registering handler for signal #0000000000000C70
+[00:00:35]: [IPC] Handle #0000000000000C70 added to the Eventhandles
+[00:00:35]: [IPC] Signal 'DST_Secondary_WorldGen' created  #0000000000000CB4
+[00:00:35]: [IPC] Clearing pending signals #0000000000000CB4...
+[00:00:35]: [IPC] Registering handler for signal #0000000000000CB4
+[00:00:35]: [IPC] Handle #0000000000000CB4 added to the Eventhandles
+[00:00:35]: [IPC] Signal 'DST_Secondary_Ready' created  #0000000000000D68
+[00:00:35]: [IPC] Clearing pending signals #0000000000000D68...
+[00:00:35]: [IPC] Registering handler for signal #0000000000000D68
+[00:00:35]: [IPC] Handle #0000000000000D68 added to the Eventhandles
+[00:00:35]: [IPC] Signal 'DST_Secondary_ErrPort' created  #0000000000000D6C
+[00:00:35]: [IPC] Clearing pending signals #0000000000000D6C...
+[00:00:35]: [IPC] Registering handler for signal #0000000000000D6C
+[00:00:35]: [IPC] Handle #0000000000000D6C added to the Eventhandles
+[00:00:35]: [IPC] Signal 'DST_Secondary_ErrStartup' created  #0000000000000DC8
+[00:00:35]: [IPC] Clearing pending signals #0000000000000DC8...
+[00:00:35]: [IPC] Registering handler for signal #0000000000000DC8
+[00:00:35]: [IPC] Handle #0000000000000DC8 added to the Eventhandles
+[00:00:35]: [IPC] Signal 'DST_Secondary_Kill' created  #0000000000000DCC
+[00:00:35]: [IPC] Clearing pending signals #0000000000000DCC...
+[00:00:35]: [IPC] Signal 'DST_Secondary_ShutdownNoSave' created  #0000000000000DD0
+[00:00:35]: [IPC] Clearing pending signals #0000000000000DD0...
+[00:00:40]: [IPC] Received DST_Secondary Starting signal !
+[00:00:40]: [IPC] Received DST_Master Starting signal !
+[00:00:56]: [IPC] Received DST_Master Ready signal !
+[00:00:59]: [IPC] Received DST_Secondary Ready signal !
+[00:00:59]: [Connect] Init client connection to 127.0.0.1|10999
+[00:00:59]: [Connect] PendingConnection::Reset(true)
+[00:00:59]: [Workshop] CancelDownloads for all pending downloads
+[00:00:59]: [Connect] InternalInitClient <3572894602834957445>
+[00:00:59]: [Shard] Starting shard mode as player
+[00:00:59]: [Connect] No server listing found for <UNASSIGNED_RAKNET_GUID>
+[00:00:59]: [Connect] Sending ping(s)...
+[00:00:59]: [Connect] DirectConnect Ping 127.0.0.1|10999
+[00:00:59]: [Connect] Ping response from 127.0.0.1|10999
+[00:00:59]: [Connect] Joining server from ping response...
+[00:00:59]: Friends are currently playing in 0 games(s)!
+[00:00:59]: You belong to 1 clan(s)!
+[00:00:59]: [Connect] Got join server response from lua
+[00:00:59]: [Workshop] ItemQuery got this many results: 50, matching: 133
+[00:00:59]: [Workshop] ModQuery got 50 results
+[00:00:59]: [Workshop] ModQuery queued to download IDs: 3771262720 3742036118 3733666701 3703272454 3670591403 3494616167 3487625569 3487273531 3485366151 3480275368 3476554880 3452907445 3439927311 3436020204 3422163939 3382938080 3361615927 3361016346 3353852416 3343873962 3342856488 3332053190 3289112324 3285344272 3255665500 3210773634 3161120380 3161119380 3161117403 3138571948 3050607025 3046680574 3044756151 3021493977 2989714781 2986194136 2979177306 2970335028 2968712975 2946486855 2928810007 2928652892 2926855182 2920845905 2906717350 2890376601 2847908822 2845410726 2845021470 2843221585
+[00:00:59]: [Workshop] ItemQuery got this many results: 50, matching: 133
+[00:00:59]: [Workshop] ModQuery got 50 results
+[00:00:59]: [Workshop] ModQuery skipping bad result: 9, ID: 2677941670
+[00:00:59]: [Workshop] ModQuery queued to download IDs: 2823458540 2813762558 2798599672 2791452067 2784715091 2774093373 2764346098 2751937554 2720256167 2713019887 2701147168 2678434617 2664453057 2640633154 2596437132 2580190251 2578151314 2571443104 2528036914 2510473186 2505341606 2384660166 2325441848 2302837868 2287303119 2260439333 2208128427 2189004162 2120828635 2115943953 2111490085 2078243581 2039181790 1998081438 1991746508 1910111177 1909182187 1852559465 1842815215 1699194522 1638724235 1595631294 1583765151 1477445131 1392778117 1378549454 1365141672 1296663404 1289779251
+[00:00:59]: [Workshop] ItemQuery got this many results: 33, matching: 133
+[00:00:59]: [Workshop] ModQuery got 33 results
+[00:00:59]: [Workshop] ModQuery queued to download IDs: 1271089343 1207269058 1185229307 1085586145 956206484 949808360 837284509 831523966 785295023 780009141 727774324 699175387 661253977 623749604 604761020 569043634 466732225 462434129 458587300 378160973 376333686 375859599 375850593 374550642 367546858 366676924 362175979 358749986 356930882 352373173 351325790 347079953 345692228
+[00:00:59]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:00:59]: [Workshop] ItemQuery finished downloading everything
+[00:01:00]: [200] Account Communication Success (13)
+[00:01:00]: [Connect] PendingConnectionDoConnect to 127.0.0.1|10999
+[00:01:00]: [Connect] DirectConnect to 127.0.0.1|10999
+[00:01:00]: Connection accepted to 127.0.0.1|10999 <601853382397652936>
+[00:01:00]: Network external address discovered: 127.0.0.1|49755
+[00:01:00]: SendClientHandShakePacket to <601853382397652936>
+[00:01:00]: DeserializeHandShakeServerListing
+[00:01:00]: Network tick rate: U=10(3), D=15
+[00:01:00]: Platform: 1
+[00:01:00]: Version: 740477
+[00:01:00]: [Steam] Game Connection initiated
+[00:01:00]: SendClientInventoryHandShakePacket to <601853382397652936>
+[00:01:04]: Begin Session: 7CC7299EA9FEDC5E
+[00:01:04]: [ClientObject] Added (pre-auth) on client: guid=601853382397652936
+[00:01:04]: [ClientObject] Received and initialized on client: guid=601853382397652936 admin=1 self=0 name=[Host]
+[00:01:04]: [ClientObject] Added (pre-auth) on client: guid=3572894602834957445
+[00:01:04]: [ClientObject] Received and initialized on client: guid=3572894602834957445 admin=1 self=1 name=Andrew
+[00:01:04]: Done Downloading Client Object Data
+[00:01:04]: DownloadMods and temp disable	
+[00:01:04]: Downloading [0] From: server_temp
+[00:01:04]: 0 (40%) 1/1 server_temp/server_save 114000b / 284419b
+[00:01:04]: 0 (80%) 1/1 server_temp/server_save 228000b / 284419b
+[00:01:04]: 0 (100%) 1/1 server_temp/server_save 284419b / 284419b
+[00:01:04]: Download complete[0] Files: 1 Size: 284419
+[00:01:04]: Collecting garbage...
+[00:01:04]: lua_gc took 0.10 seconds
+[00:01:04]: ~ShardLuaProxy()
+[00:01:04]: ~cEventLeaderboardProxy()
+[00:01:04]: ~ItemServerLuaProxy()
+[00:01:04]: ~InventoryLuaProxy()
+[00:01:04]: ~NetworkLuaProxy()
+[00:01:04]: ~SimLuaProxy()
+[00:01:04]: [Workshop] CancelDownloads for all pending downloads
+[00:01:04]: lua_close took 0.09 seconds
+[00:01:04]: ReleaseAll
+[00:01:04]: ReleaseAll Finished
+[00:01:04]: cGame::StartPlaying
+[00:01:04]: AppVersion::GetArchitecture() x64
+[00:01:04]: LOADING LUA
+[00:01:04]: DoLuaFile scripts/main.lua
+[00:01:04]: DoLuaFile loading buffer scripts/main.lua
+[00:01:04]: Translator:LoadPOFile - loading file: scripts/languages/chinese_s.po	
+[00:01:06]:   taskgrouplist:	default	联机版	
+[00:01:06]:   taskgrouplist:	classic	经典	
+[00:01:06]:   taskgrouplist:	cave_default	地下	
+[00:01:06]:   taskgrouplist:	lavaarena_taskset	熔炉	
+[00:01:06]:   taskgrouplist:	quagmire_taskset	暴食	
+[00:01:06]: Running main.lua
+	
+[00:01:06]: loaded modindex	
+[00:01:06]: WARNING: icon paths for mod workshop-3452907445 (近期bug修复(简易血条已无需该补丁)) are not valid. Got icon_atlas="modicon.xml" and icon="modicon.tex".
+Please ensure that these point to valid files in your mod folder, or else comment out those lines from your modinfo.lua.	
+[00:01:06]: ModIndex: Beginning normal load sequence.
+	
+[00:01:06]: ModIndex:GetModsToLoad inserting moddir, 	HXCB_Bank	
+[00:01:06]: Could not load mod_config_data/modconfiguration_HXCB_Bank	
+[00:01:06]: Loading mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜) Version:10.95	
+[00:01:06]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	Loading modworldgenmain.lua	
+[00:01:06]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:01:06]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	Loading modmain.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/start.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/preload.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/1.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/2.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/85.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/3.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/4.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/5.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/6.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/7.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/8.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/9.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/10.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/11.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/12.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/13.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/14.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/15.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/16.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/17.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/18.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/19.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/20.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/21.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/22.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/23.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/24.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/25.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/26.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/27.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/28.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/29.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/30.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/31.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/32.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/34.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/36.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/37.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/38.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/39.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/40.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/41.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/42.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/43.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/44.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/45.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/46.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/47.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/48.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/49.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/50.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/51.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/52.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/53.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/54.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/55.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/56.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/57.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/58.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/59.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/60.lua	
+[00:01:06]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:01:06]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:01:06]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:01:06]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:01:06]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:01:06]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:01:06]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:01:06]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:01:06]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:01:06]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:01:06]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:01:06]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:01:06]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:01:06]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:01:06]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/61.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/62.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/63.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/64.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/65.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/66.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/67.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/68.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/69.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/70.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/71.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/72.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/73.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/74.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/75.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/76.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/77.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/78.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/79.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/80.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/81.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/82.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/83.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/84.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/86.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/87.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/88.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/89.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/90.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/91.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/92.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/93.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/94.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/95.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/96.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/97.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/98.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/thanks.lua	
+[00:01:06]: modimport: ../mods/HXCB_Bank/modtable/end.lua	
+[00:01:06]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:01:06]: LOADING LUA SUCCESS
+[00:01:06]: PlayerDeaths loaded morgue	6267	
+[00:01:06]: PlayerHistory loaded player_history (v2) len:1108	
+[00:01:06]: ServerPreferences loaded server_preferences	2	
+[00:01:06]: ConsoleScreenSettings loaded consolescreen	803	
+[00:01:06]: bloom_enabled	true	
+[00:01:06]: EnableShadeRenderer: 	true	
+[00:01:06]: OnFilesLoaded()	
+[00:01:06]: OnUpdatePurchaseStateComplete	
+[00:01:06]: Loading world: client_temp/server_save	
+[00:01:06]: Save file is at version 5.23	
+[00:01:06]: Klump load on boot started.	
+[00:01:06]: Klump files loaded: 	0	
+[00:01:06]: 	Unload FE	
+[00:01:06]: 	Unload FE done	
+[00:01:07]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	Registering prefabs	
+[00:01:07]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	  Registering prefab file: prefabs/hrange	
+[00:01:07]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	    hrange	
+[00:01:07]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	  Registering prefab file: prefabs/harrow	
+[00:01:07]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	    harrow	
+[00:01:07]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	  Registering prefab file: prefabs/hminisign	
+[00:01:07]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	    hminisign	
+[00:01:07]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	  Registering prefab file: prefabs/hgrid	
+[00:01:07]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	    hgrid	
+[00:01:07]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	  Registering prefab file: prefabs/hfloorkit	
+[00:01:07]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	    hfloorkit	
+[00:01:07]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	  Registering default mod prefab	
+[00:01:07]: 	LOAD BE	
+[00:01:15]: 	LOAD BE: done	
+[00:01:15]: OVERRIDE: setting	healthpenalty	to	always	
+[00:01:15]: OVERRIDE: setting	wanderingtrader_enabled	to	always	
+[00:01:15]: OVERRIDE: setting	lessdamagetaken	to	none	
+[00:01:15]: MiniMapComponent::AddAtlas( minimap/minimap_data1.xml )
+[00:01:15]: MiniMapComponent::AddAtlas( minimap/minimap_data2.xml )
+[00:01:15]: Loading 19 new character(s)	
+[00:01:15]: Total 19 character(s) loaded	
+[00:01:15]: World generated on build 740477 with save version: 5.23, using seed: 	
+[00:01:15]: OVERRIDE: setting	ghostenabled	to	always	
+[00:01:15]: OVERRIDE: setting	resettime	to	none	
+[00:01:15]: OVERRIDE: setting	basicresource_regrowth	to	always	
+[00:01:15]: OVERRIDE: setting	portalresurection	to	always	
+[00:01:15]: OVERRIDE: setting	spawnmode	to	fixed	
+[00:01:15]: OVERRIDE: setting	ghostsanitydrain	to	none	
+[00:01:15]: Reconstructing topology	
+[00:01:15]: 	...Sorting points	
+[00:01:15]: 	...Sorting edges	
+[00:01:15]: 	...Connecting nodes	
+[00:01:15]: 	...Validating connections	
+[00:01:15]: 	...Housekeeping	
+[00:01:15]: 	...Done!	
+[00:01:15]: Check for write access: TRUE
+[00:01:15]: Check for read access: TRUE
+[00:01:15]: Available disk space for save files: 1525533 MB
+[00:01:15]: ModIndex: Load sequence finished successfully.	
+[00:01:15]: Reset() returning
+[00:01:23]: Attempting to send resume request
+[00:01:24]: ReceiveResumeNotification
+[00:01:24]: Deserializing tile data (435 x 435)
+[00:01:24]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:01:24]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:01:24]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:01:24]: Serializing user: session/7CC7299EA9FEDC5E/A7LH6IPPCKUH/0000000001
+[00:01:43]: Server Paused	
+[00:03:31]: Server Unpaused	
+[00:03:41]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:03:41]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:03:41]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:03:47]: Server Autopaused	
+[00:03:48]: DoRestart:	true	
+[00:03:48]: Server Unpaused	
+[00:03:49]: Serializing user: session/7CC7299EA9FEDC5E/A7LH6IPPCKUH/0000000001
+[00:03:49]: [Steam] Game Connection terminated (2130706433|10999)
+[00:03:49]: [Shard] Stopping shard mode
+[00:03:49]: [Workshop] CancelDownloads for all pending downloads
+[00:03:49]: [IPC] Sending signal... #0000000000000E58
+[00:03:50]: [IPC] Unregistering handler for signal #0000000000000E40
+[00:03:50]: [IPC] Unregistering handler for signal #0000000000000E44
+[00:03:50]: [IPC] Unregistering handler for signal #0000000000000E48
+[00:03:50]: [IPC] Unregistering handler for signal #0000000000000E4C
+[00:03:50]: [IPC] Unregistering handler for signal #0000000000000E50
+[00:03:50]: [IPC] Sending signal... #0000000000000DCC
+[00:03:51]: [IPC] Unregistering handler for signal #0000000000000C70
+[00:03:51]: [IPC] Unregistering handler for signal #0000000000000CB4
+[00:03:51]: [IPC] Unregistering handler for signal #0000000000000D68
+[00:03:51]: [IPC] Unregistering handler for signal #0000000000000D6C
+[00:03:51]: [IPC] Unregistering handler for signal #0000000000000DC8
+[00:03:51]: Collecting garbage...
+[00:03:51]: lua_gc took 0.08 seconds
+[00:03:51]: ~ShardLuaProxy()
+[00:03:51]: ~cEventLeaderboardProxy()
+[00:03:51]: ~ItemServerLuaProxy()
+[00:03:51]: ~InventoryLuaProxy()
+[00:03:51]: ~NetworkLuaProxy()
+[00:03:51]: ~SimLuaProxy()
+[00:03:51]: [Workshop] CancelDownloads for all pending downloads
+[00:03:51]: lua_close took 0.07 seconds
+[00:03:51]: ReleaseAll
+[00:03:51]: ReleaseAll Finished
+[00:03:51]: cGame::StartPlaying
+[00:03:51]: AppVersion::GetArchitecture() x64
+[00:03:51]: LOADING LUA
+[00:03:51]: DoLuaFile scripts/main.lua
+[00:03:51]: DoLuaFile loading buffer scripts/main.lua
+[00:03:51]: Translator:LoadPOFile - loading file: scripts/languages/chinese_s.po	
+[00:03:52]:   taskgrouplist:	default	联机版	
+[00:03:52]:   taskgrouplist:	classic	经典	
+[00:03:52]:   taskgrouplist:	cave_default	地下	
+[00:03:52]:   taskgrouplist:	lavaarena_taskset	熔炉	
+[00:03:52]:   taskgrouplist:	quagmire_taskset	暴食	
+[00:03:52]: Running main.lua
+	
+[00:03:52]: unloading prefabs for mod HXCB_Bank (群鸟绘卷 · 春xx󰀜)	
+[00:03:52]: loaded modindex	
+[00:03:52]: WARNING: icon paths for mod workshop-3452907445 (近期bug修复(简易血条已无需该补丁)) are not valid. Got icon_atlas="modicon.xml" and icon="modicon.tex".
+Please ensure that these point to valid files in your mod folder, or else comment out those lines from your modinfo.lua.	
+[00:03:52]: ModIndex: Beginning normal load sequence.
+	
+[00:03:52]: ModIndex:GetModsToLoad inserting moddir, 	HXCB_Bank	
+[00:03:52]: Could not load mod_config_data/modconfiguration_HXCB_Bank	
+[00:03:52]: Loading mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜) Version:10.95	
+[00:03:52]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	Loading modworldgenmain.lua	
+[00:03:52]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	  Mod had no modworldgenmain.lua. Skipping.	
+[00:03:52]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	Loading modmain.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/start.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/preload.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/1.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/2.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/85.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/3.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/4.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/5.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/6.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/7.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/8.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/9.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/10.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/11.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/12.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/13.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/14.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/15.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/16.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/17.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/18.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/19.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/20.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/21.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/22.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/23.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/24.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/25.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/26.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/27.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/28.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/29.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/30.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/31.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/32.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/34.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/36.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/37.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/38.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/39.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/40.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/41.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/42.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/43.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/44.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/45.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/46.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/47.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/48.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/49.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/50.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/51.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/52.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/53.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/54.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/55.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/56.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/57.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/58.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/59.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/60.lua	
+[00:03:52]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:03:52]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:03:52]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:03:52]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:03:52]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:03:52]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:03:52]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:03:52]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:03:52]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:03:52]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:03:52]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:03:52]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:03:52]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:03:52]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:03:52]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:03:52]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:03:52]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:03:52]: WARNING! Invalid resource handle for atlas 'FROMNUM', did you remember to load the asset?
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/61.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/62.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/63.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/64.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/65.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/66.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/67.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/68.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/69.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/70.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/71.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/72.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/73.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/74.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/75.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/76.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/77.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/78.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/79.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/80.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/81.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/82.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/83.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/84.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/86.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/87.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/88.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/89.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/90.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/91.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/92.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/93.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/94.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/95.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/96.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/97.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/98.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/thanks.lua	
+[00:03:52]: modimport: ../mods/HXCB_Bank/modtable/end.lua	
+[00:03:53]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[00:03:53]: LOADING LUA SUCCESS
+[00:03:53]: PlayerDeaths loaded morgue	6267	
+[00:03:53]: PlayerHistory loaded player_history (v2) len:1108	
+[00:03:53]: ServerPreferences loaded server_preferences	2	
+[00:03:53]: ConsoleScreenSettings loaded consolescreen	803	
+[00:03:53]: bloom_enabled	true	
+[00:03:53]: EnableShadeRenderer: 	true	
+[00:03:53]: loaded shardsaveindex	
+[00:03:53]: OnFilesLoaded()	
+[00:03:53]: OnUpdatePurchaseStateComplete	
+[00:03:53]: Klump load on boot started.	
+[00:03:53]: Klump files loaded: 	0	
+[00:03:53]: 	Unload characters	
+[00:03:53]: 	Unload BE	
+[00:03:53]: 	Unload BE done	
+[00:03:53]: Could not unload undefined prefab (ocean_splash_med1)
+[00:03:53]: Could not unload undefined prefab (ocean_splash_med2)
+[00:03:53]: Could not unload undefined prefab (ocean_splash_med1)
+[00:03:53]: Could not unload undefined prefab (ocean_splash_med2)
+[00:03:53]: Could not unload undefined prefab (ocean_splash_med1)
+[00:03:53]: Could not unload undefined prefab (ocean_splash_med2)
+[00:03:53]: Could not unload undefined prefab (ocean_splash_med1)
+[00:03:53]: Could not unload undefined prefab (ocean_splash_med2)
+[00:03:53]: Could not unload undefined prefab (shadowmeteor)
+[00:03:53]: Could not unload undefined prefab (moon_altar_link_contained)
+[00:03:53]: Could not unload undefined prefab (gestalt_alterguardian_projectile)
+[00:03:53]: Could not unload undefined prefab (mining_moonglass_fx)
+[00:03:53]: Could not unload undefined prefab (moon_device_break_stage1)
+[00:03:53]: Could not unload undefined prefab (moon_device_break_stage2)
+[00:03:53]: Could not unload undefined prefab (moon_device_break_stage3)
+[00:03:53]: Could not unload undefined prefab (moon_altar_break)
+[00:03:53]: Could not unload undefined prefab (moon_altar_crown_break)
+[00:03:53]: Could not unload undefined prefab (burntground)
+[00:03:53]: Could not unload undefined prefab (moon_device_meteor_spawner)
+[00:03:53]: Could not unload undefined prefab (construction_container)
+[00:03:53]: Could not unload undefined prefab (moon_altar_link_contained)
+[00:03:53]: Could not unload undefined prefab (moon_device_break_stage1)
+[00:03:53]: Could not unload undefined prefab (moon_device_break_stage2)
+[00:03:53]: Could not unload undefined prefab (moon_device_break_stage3)
+[00:03:53]: Could not unload undefined prefab (moon_altar_break)
+[00:03:53]: Could not unload undefined prefab (moon_altar_crown_break)
+[00:03:53]: Could not unload undefined prefab (burntground)
+[00:03:53]: Could not unload undefined prefab (moon_device_meteor_spawner)
+[00:03:53]: Could not unload undefined prefab (construction_container)
+[00:03:53]: Could not unload undefined prefab (ash)
+[00:03:53]: Could not unload undefined prefab (campfirefire)
+[00:03:53]: Could not unload undefined prefab (ash)
+[00:03:53]: Could not unload undefined prefab (campfirefire)
+[00:03:53]: Could not unload undefined prefab (oceanfishinghook_ripple)
+[00:03:53]: Could not unload undefined prefab (ocean_splash_med1)
+[00:03:53]: Could not unload undefined prefab (ocean_splash_med2)
+[00:03:53]: Could not unload undefined prefab (splash_ocean)
+[00:03:53]: Could not unload undefined prefab (oceanfishinghook_ripple)
+[00:03:53]: Could not unload undefined prefab (ocean_splash_med1)
+[00:03:53]: Could not unload undefined prefab (ocean_splash_med2)
+[00:03:53]: Could not unload undefined prefab (splash_ocean)
+[00:03:54]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	Registering prefabs	
+[00:03:54]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	  Registering prefab file: prefabs/hrange	
+[00:03:54]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	    hrange	
+[00:03:54]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	  Registering prefab file: prefabs/harrow	
+[00:03:54]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	    harrow	
+[00:03:54]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	  Registering prefab file: prefabs/hminisign	
+[00:03:54]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	    hminisign	
+[00:03:54]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	  Registering prefab file: prefabs/hgrid	
+[00:03:54]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	    hgrid	
+[00:03:54]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	  Registering prefab file: prefabs/hfloorkit	
+[00:03:54]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	    hfloorkit	
+[00:03:54]: Mod: HXCB_Bank (群鸟绘卷 · 春xx󰀜)	  Registering default mod prefab	
+[00:03:54]: 	Load FE	
+[00:03:54]: 	Load FE: done	
+[00:03:54]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/1218855623/client_save/blocklist.txt (Failure)
+[00:03:54]: OnLoadPermissionList: APP:Klei//DoNotStarveTogether/1218855623/client_save/adminlist.txt (Success)
+[00:03:54]: OnLoadUserIdList: APP:Klei//DoNotStarveTogether/1218855623/client_save/whitelist.txt (Failure)
+[00:03:54]: [MOTD] Downloading info from	https://motd.klei.com/motd.json/?game=dst&platform=STEAM&locale=CN&lang=schinese&version=740477	
+[00:03:54]: Check for write access: TRUE
+[00:03:54]: Check for read access: TRUE
+[00:03:54]: Available disk space for save files: 1525512 MB
+[00:03:54]: ModIndex: Load sequence finished successfully.	
+[00:03:54]: Reset() returning
+[00:03:54]: Do AutoLogin	
+[00:03:55]: [200] Account Communication Success (6)
+[00:03:55]: Received (KU_iJIpbbFH) from TokenPurpose
+[00:03:55]: [Steam] Auth Session Ticket requested...
+[00:03:55]: [MOTD] Done Loading.	
+[00:03:55]: There is no active event to get the status of.
+[00:03:55]: [DLCS] 0, 2132800:0, 1338540:0, 1485060:0, 2236180:0, 282470:0, 840750:0, 1558300:0, 1205500:0, 1084430:0, 1289760:0, 1899050:0, 1051700:0, 3155070:0, 1205501:0, 981701:0, 840770:0, 1167510:0, 1447360:0, 981700:0, 840760:0, 382560:0, 1694780:0, 1874370:0, 798750:0, 1522880:0, 1230830:1:1, 1710241:0, 457140:1:1, 1172860:0, 1272440:0, 1710240:0, 2241030:0, 2711510:0, 3373370:0, 4211520:0, 393010:0, 987340:0, 2058281:0, 962960:0, 1167330:0, 2170670:0, 2058280:0, 798740:0, 2170671:0, 1612410:0, 1836630:0, 2769680:0, 3373360:0, 974740:0, 1698560:0, 2377640:0, 2007370:0, 712640:0, 981702:0
+[00:03:55]: [Steam] Got Auth Session Ticket
+[00:03:55]: could not load pending_keyvalues_prod
+[00:03:56]: loaded inventory_cache_prod
+[00:03:56]: using inventory state token from cached file
+[00:03:59]: saved APP:Klei//DoNotStarveTogether/1218855623/client_save/inventory_cache_prod
+[00:03:59]: saved APP:Klei//DoNotStarveTogether/1218855623/client_save/inventory_cache_prod_sig
+[00:03:59]: [Workshop] ItemQuery got this many results: 50, matching: 133
+[00:03:59]: [Workshop] ModQuery got 50 results
+[00:03:59]: [Workshop] ModQuery queued to download IDs: 3771262720 3742036118 3733666701 3703272454 3670591403 3494616167 3487625569 3487273531 3485366151 3480275368 3476554880 3452907445 3439927311 3436020204 3422163939 3382938080 3361615927 3361016346 3353852416 3343873962 3342856488 3332053190 3289112324 3285344272 3255665500 3210773634 3161120380 3161119380 3161117403 3138571948 3050607025 3046680574 3044756151 3021493977 2989714781 2986194136 2979177306 2970335028 2968712975 2946486855 2928810007 2928652892 2926855182 2920845905 2906717350 2890376601 2847908822 2845410726 2845021470 2843221585
+[00:03:59]: [Workshop] ItemQuery got this many results: 50, matching: 133
+[00:03:59]: [Workshop] ModQuery got 50 results
+[00:03:59]: [Workshop] ModQuery skipping bad result: 9, ID: 2677941670
+[00:03:59]: [Workshop] ModQuery queued to download IDs: 2823458540 2813762558 2798599672 2791452067 2784715091 2774093373 2764346098 2751937554 2720256167 2713019887 2701147168 2678434617 2664453057 2640633154 2596437132 2580190251 2578151314 2571443104 2528036914 2510473186 2505341606 2384660166 2325441848 2302837868 2287303119 2260439333 2208128427 2189004162 2120828635 2115943953 2111490085 2078243581 2039181790 1998081438 1991746508 1910111177 1909182187 1852559465 1842815215 1699194522 1638724235 1595631294 1583765151 1477445131 1392778117 1378549454 1365141672 1296663404 1289779251
+[00:03:59]: [Workshop] ItemQuery got this many results: 33, matching: 133
+[00:03:59]: [Workshop] ModQuery got 33 results
+[00:03:59]: [Workshop] ModQuery queued to download IDs: 1271089343 1207269058 1185229307 1085586145 956206484 949808360 837284509 831523966 785295023 780009141 727774324 699175387 661253977 623749604 604761020 569043634 466732225 462434129 458587300 378160973 376333686 375859599 375850593 374550642 367546858 366676924 362175979 358749986 356930882 352373173 351325790 347079953 345692228
+[00:03:59]: [Workshop] ItemQuery finished all queries, moving to download phase
+[00:03:59]: [Workshop] ItemQuery finished downloading everything
+[00:33:55]: [200] Account Communication Success (6)
+[00:33:55]: Received (KU_iJIpbbFH) from TokenPurpose
+[00:33:55]: [Steam] Auth Session Ticket requested...
+[00:33:55]: [Steam] Got Auth Session Ticket
+[01:03:55]: [200] Account Communication Success (6)
+[01:03:55]: Received (KU_iJIpbbFH) from TokenPurpose
+[01:03:55]: [Steam] Auth Session Ticket requested...
+[01:03:55]: [Steam] Got Auth Session Ticket
+[01:14:38]: Getting top mod details...
+[01:14:38]: Frontend-Unloading mod 'all'.	
+[01:14:38]: ../mods/DST-LoanMod/modicon.tex - H��H�\$0H�� _�����������H�\$WH�� H��� is not a valid Klei texture.
+[01:14:38]: Could not load texture ../mods/DST-LoanMod/modicon.tex
+[01:14:38]: ../mods/DST-LoanMod/modicon.tex - H��H�\$0H�� _�����������H�\$WH�� H��� is not a valid Klei texture.
+[01:14:38]: Could not load texture ../mods/DST-LoanMod/modicon.tex
+[01:14:38]: GOT top mod details...50
+[01:14:39]: [Workshop] ItemQuery got this many results: 50, matching: 133
+[01:14:39]: [Workshop] ModQuery got 50 results
+[01:14:39]: [Workshop] ModQuery queued to download IDs: 3771262720 3742036118 3733666701 3703272454 3670591403 3494616167 3487625569 3487273531 3485366151 3480275368 3476554880 3452907445 3439927311 3436020204 3422163939 3382938080 3361615927 3361016346 3353852416 3343873962 3342856488 3332053190 3289112324 3285344272 3255665500 3210773634 3161120380 3161119380 3161117403 3138571948 3050607025 3046680574 3044756151 3021493977 2989714781 2986194136 2979177306 2970335028 2968712975 2946486855 2928810007 2928652892 2926855182 2920845905 2906717350 2890376601 2847908822 2845410726 2845021470 2843221585
+[01:14:40]: [Workshop] ItemQuery got this many results: 50, matching: 133
+[01:14:40]: [Workshop] ModQuery got 50 results
+[01:14:40]: [Workshop] ModQuery skipping bad result: 9, ID: 2677941670
+[01:14:40]: [Workshop] ModQuery queued to download IDs: 2823458540 2813762558 2798599672 2791452067 2784715091 2774093373 2764346098 2751937554 2720256167 2713019887 2701147168 2678434617 2664453057 2640633154 2596437132 2580190251 2578151314 2571443104 2528036914 2510473186 2505341606 2384660166 2325441848 2302837868 2287303119 2260439333 2208128427 2189004162 2120828635 2115943953 2111490085 2078243581 2039181790 1998081438 1991746508 1910111177 1909182187 1852559465 1842815215 1699194522 1638724235 1595631294 1583765151 1477445131 1392778117 1378549454 1365141672 1296663404 1289779251
+[01:14:40]: [Workshop] ItemQuery got this many results: 33, matching: 133
+[01:14:40]: [Workshop] ModQuery got 33 results
+[01:14:40]: [Workshop] ModQuery queued to download IDs: 1271089343 1207269058 1185229307 1085586145 956206484 949808360 837284509 831523966 785295023 780009141 727774324 699175387 661253977 623749604 604761020 569043634 466732225 462434129 458587300 378160973 376333686 375859599 375850593 374550642 367546858 366676924 362175979 358749986 356930882 352373173 351325790 347079953 345692228
+[01:14:40]: [Workshop] ItemQuery finished all queries, moving to download phase
+[01:14:40]: [Workshop] ItemQuery finished downloading everything
+[01:14:43]: Frontend-Unloading mod 'HXCB_Bank'.	
+[01:14:46]: FrontendLoadMod	DST_BANK_MOD	
+[01:14:46]: Could not load mod_config_data/modconfiguration_DST_BANK_MOD	
+[01:14:46]: Fontend-Loading mod: DST_BANK_MOD Version: (No modinfo.lua, using defaults... )	
+[01:14:46]: Mod: DST_BANK_MOD	Loading modservercreationmain.lua	
+[01:14:46]: Mod: DST_BANK_MOD	  Mod had no modservercreationmain.lua. Skipping.	
+[01:14:46]: Mod: DST_BANK_MOD	Loading modworldgenmain.lua	
+[01:14:46]: Mod: DST_BANK_MOD	  Mod had no modworldgenmain.lua. Skipping.	
+[01:14:46]: [Workshop] ItemQuery got this many results: 50, matching: 133
+[01:14:46]: [Workshop] ModQuery got 50 results
+[01:14:46]: [Workshop] ModQuery queued to download IDs: 3771262720 3742036118 3733666701 3703272454 3670591403 3494616167 3487625569 3487273531 3485366151 3480275368 3476554880 3452907445 3439927311 3436020204 3422163939 3382938080 3361615927 3361016346 3353852416 3343873962 3342856488 3332053190 3289112324 3285344272 3255665500 3210773634 3161120380 3161119380 3161117403 3138571948 3050607025 3046680574 3044756151 3021493977 2989714781 2986194136 2979177306 2970335028 2968712975 2946486855 2928810007 2928652892 2926855182 2920845905 2906717350 2890376601 2847908822 2845410726 2845021470 2843221585
+[01:14:46]: [Workshop] ItemQuery got this many results: 50, matching: 133
+[01:14:46]: [Workshop] ModQuery got 50 results
+[01:14:46]: [Workshop] ModQuery skipping bad result: 9, ID: 2677941670
+[01:14:46]: [Workshop] ModQuery queued to download IDs: 2823458540 2813762558 2798599672 2791452067 2784715091 2774093373 2764346098 2751937554 2720256167 2713019887 2701147168 2678434617 2664453057 2640633154 2596437132 2580190251 2578151314 2571443104 2528036914 2510473186 2505341606 2384660166 2325441848 2302837868 2287303119 2260439333 2208128427 2189004162 2120828635 2115943953 2111490085 2078243581 2039181790 1998081438 1991746508 1910111177 1909182187 1852559465 1842815215 1699194522 1638724235 1595631294 1583765151 1477445131 1392778117 1378549454 1365141672 1296663404 1289779251
+[01:14:46]: [Workshop] ItemQuery got this many results: 33, matching: 133
+[01:14:46]: [Workshop] ModQuery got 33 results
+[01:14:46]: [Workshop] ModQuery queued to download IDs: 1271089343 1207269058 1185229307 1085586145 956206484 949808360 837284509 831523966 785295023 780009141 727774324 699175387 661253977 623749604 604761020 569043634 466732225 462434129 458587300 378160973 376333686 375859599 375850593 374550642 367546858 366676924 362175979 358749986 356930882 352373173 351325790 347079953 345692228
+[01:14:46]: [Workshop] ItemQuery finished all queries, moving to download phase
+[01:14:46]: [Workshop] ItemQuery finished downloading everything
+[01:14:47]: [Workshop] ItemQuery got this many results: 50, matching: 133
+[01:14:47]: [Workshop] ModQuery got 50 results
+[01:14:47]: [Workshop] ModQuery queued to download IDs: 3771262720 3742036118 3733666701 3703272454 3670591403 3494616167 3487625569 3487273531 3485366151 3480275368 3476554880 3452907445 3439927311 3436020204 3422163939 3382938080 3361615927 3361016346 3353852416 3343873962 3342856488 3332053190 3289112324 3285344272 3255665500 3210773634 3161120380 3161119380 3161117403 3138571948 3050607025 3046680574 3044756151 3021493977 2989714781 2986194136 2979177306 2970335028 2968712975 2946486855 2928810007 2928652892 2926855182 2920845905 2906717350 2890376601 2847908822 2845410726 2845021470 2843221585
+[01:14:47]: [Workshop] ItemQuery got this many results: 50, matching: 133
+[01:14:47]: [Workshop] ModQuery got 50 results
+[01:14:47]: [Workshop] ModQuery skipping bad result: 9, ID: 2677941670
+[01:14:47]: [Workshop] ModQuery queued to download IDs: 2823458540 2813762558 2798599672 2791452067 2784715091 2774093373 2764346098 2751937554 2720256167 2713019887 2701147168 2678434617 2664453057 2640633154 2596437132 2580190251 2578151314 2571443104 2528036914 2510473186 2505341606 2384660166 2325441848 2302837868 2287303119 2260439333 2208128427 2189004162 2120828635 2115943953 2111490085 2078243581 2039181790 1998081438 1991746508 1910111177 1909182187 1852559465 1842815215 1699194522 1638724235 1595631294 1583765151 1477445131 1392778117 1378549454 1365141672 1296663404 1289779251
+[01:14:47]: [Workshop] ItemQuery got this many results: 33, matching: 133
+[01:14:47]: [Workshop] ModQuery got 33 results
+[01:14:47]: [Workshop] ModQuery queued to download IDs: 1271089343 1207269058 1185229307 1085586145 956206484 949808360 837284509 831523966 785295023 780009141 727774324 699175387 661253977 623749604 604761020 569043634 466732225 462434129 458587300 378160973 376333686 375859599 375850593 374550642 367546858 366676924 362175979 358749986 356930882 352373173 351325790 347079953 345692228
+[01:14:47]: [Workshop] ItemQuery finished all queries, moving to download phase
+[01:14:47]: [Workshop] ItemQuery finished downloading everything
+[01:14:48]: Frontend-Unloading mod 'DST_BANK_MOD'.	
+[01:14:48]: FrontendLoadMod	DST_BANK_MOD	
+[01:14:48]: Could not load mod_config_data/modconfiguration_DST_BANK_MOD	
+[01:14:48]: Fontend-Loading mod: DST_BANK_MOD Version: (No modinfo.lua, using defaults... )	
+[01:14:48]: Mod: DST_BANK_MOD	Loading modservercreationmain.lua	
+[01:14:48]: Mod: DST_BANK_MOD	  Mod had no modservercreationmain.lua. Skipping.	
+[01:14:48]: Mod: DST_BANK_MOD	Loading modworldgenmain.lua	
+[01:14:48]: Mod: DST_BANK_MOD	  Mod had no modworldgenmain.lua. Skipping.	
+[01:14:50]: [Workshop] ItemQuery got this many results: 50, matching: 133
+[01:14:50]: [Workshop] ModQuery got 50 results
+[01:14:50]: [Workshop] ModQuery queued to download IDs: 3771262720 3742036118 3733666701 3703272454 3670591403 3494616167 3487625569 3487273531 3485366151 3480275368 3476554880 3452907445 3439927311 3436020204 3422163939 3382938080 3361615927 3361016346 3353852416 3343873962 3342856488 3332053190 3289112324 3285344272 3255665500 3210773634 3161120380 3161119380 3161117403 3138571948 3050607025 3046680574 3044756151 3021493977 2989714781 2986194136 2979177306 2970335028 2968712975 2946486855 2928810007 2928652892 2926855182 2920845905 2906717350 2890376601 2847908822 2845410726 2845021470 2843221585
+[01:14:50]: [Workshop] ItemQuery got this many results: 50, matching: 133
+[01:14:50]: [Workshop] ModQuery got 50 results
+[01:14:50]: [Workshop] ModQuery skipping bad result: 9, ID: 2677941670
+[01:14:50]: [Workshop] ModQuery queued to download IDs: 2823458540 2813762558 2798599672 2791452067 2784715091 2774093373 2764346098 2751937554 2720256167 2713019887 2701147168 2678434617 2664453057 2640633154 2596437132 2580190251 2578151314 2571443104 2528036914 2510473186 2505341606 2384660166 2325441848 2302837868 2287303119 2260439333 2208128427 2189004162 2120828635 2115943953 2111490085 2078243581 2039181790 1998081438 1991746508 1910111177 1909182187 1852559465 1842815215 1699194522 1638724235 1595631294 1583765151 1477445131 1392778117 1378549454 1365141672 1296663404 1289779251
+[01:14:50]: [Workshop] ItemQuery got this many results: 33, matching: 133
+[01:14:50]: [Workshop] ModQuery got 33 results
+[01:14:50]: [Workshop] ModQuery queued to download IDs: 1271089343 1207269058 1185229307 1085586145 956206484 949808360 837284509 831523966 785295023 780009141 727774324 699175387 661253977 623749604 604761020 569043634 466732225 462434129 458587300 378160973 376333686 375859599 375850593 374550642 367546858 366676924 362175979 358749986 356930882 352373173 351325790 347079953 345692228
+[01:14:50]: [Workshop] ItemQuery finished all queries, moving to download phase
+[01:14:50]: [Workshop] ItemQuery finished downloading everything
+[01:14:50]: [Workshop] ItemQuery got this many results: 50, matching: 133
+[01:14:50]: [Workshop] ModQuery got 50 results
+[01:14:50]: [Workshop] ModQuery queued to download IDs: 3771262720 3742036118 3733666701 3703272454 3670591403 3494616167 3487625569 3487273531 3485366151 3480275368 3476554880 3452907445 3439927311 3436020204 3422163939 3382938080 3361615927 3361016346 3353852416 3343873962 3342856488 3332053190 3289112324 3285344272 3255665500 3210773634 3161120380 3161119380 3161117403 3138571948 3050607025 3046680574 3044756151 3021493977 2989714781 2986194136 2979177306 2970335028 2968712975 2946486855 2928810007 2928652892 2926855182 2920845905 2906717350 2890376601 2847908822 2845410726 2845021470 2843221585
+[01:14:50]: [Workshop] ItemQuery got this many results: 50, matching: 133
+[01:14:50]: [Workshop] ModQuery got 50 results
+[01:14:50]: [Workshop] ModQuery skipping bad result: 9, ID: 2677941670
+[01:14:50]: [Workshop] ModQuery queued to download IDs: 2823458540 2813762558 2798599672 2791452067 2784715091 2774093373 2764346098 2751937554 2720256167 2713019887 2701147168 2678434617 2664453057 2640633154 2596437132 2580190251 2578151314 2571443104 2528036914 2510473186 2505341606 2384660166 2325441848 2302837868 2287303119 2260439333 2208128427 2189004162 2120828635 2115943953 2111490085 2078243581 2039181790 1998081438 1991746508 1910111177 1909182187 1852559465 1842815215 1699194522 1638724235 1595631294 1583765151 1477445131 1392778117 1378549454 1365141672 1296663404 1289779251
+[01:14:50]: [Workshop] ItemQuery got this many results: 33, matching: 133
+[01:14:50]: [Workshop] ModQuery got 33 results
+[01:14:50]: [Workshop] ModQuery queued to download IDs: 1271089343 1207269058 1185229307 1085586145 956206484 949808360 837284509 831523966 785295023 780009141 727774324 699175387 661253977 623749604 604761020 569043634 466732225 462434129 458587300 378160973 376333686 375859599 375850593 374550642 367546858 366676924 362175979 358749986 356930882 352373173 351325790 347079953 345692228
+[01:14:50]: [Workshop] ItemQuery finished all queries, moving to download phase
+[01:14:50]: [Workshop] ItemQuery finished downloading everything
+[01:14:51]: Frontend-Unloading mod 'DST_BANK_MOD'.	
+[01:14:57]: [IPC] Clearing pending signals #0000000000000E40...
+[01:14:57]: [IPC] Registering handler for signal #0000000000000E40
+[01:14:57]: [IPC] Handle #0000000000000E40 added to the Eventhandles
+[01:14:57]: [IPC] Clearing pending signals #0000000000000E44...
+[01:14:57]: [IPC] Registering handler for signal #0000000000000E44
+[01:14:57]: [IPC] Handle #0000000000000E44 added to the Eventhandles
+[01:14:57]: [IPC] Clearing pending signals #0000000000000E48...
+[01:14:57]: [IPC] Registering handler for signal #0000000000000E48
+[01:14:57]: [IPC] Handle #0000000000000E48 added to the Eventhandles
+[01:14:57]: [IPC] Clearing pending signals #0000000000000E4C...
+[01:14:57]: [IPC] Registering handler for signal #0000000000000E4C
+[01:14:57]: [IPC] Handle #0000000000000E4C added to the Eventhandles
+[01:14:57]: [IPC] Clearing pending signals #0000000000000E50...
+[01:14:57]: [IPC] Registering handler for signal #0000000000000E50
+[01:14:57]: [IPC] Handle #0000000000000E50 added to the Eventhandles
+[01:14:57]: [IPC] Clearing pending signals #0000000000000E58...
+[01:14:57]: [IPC] Clearing pending signals #0000000000000E54...
+[01:14:57]: [IPC] Clearing pending signals #0000000000000C70...
+[01:14:57]: [IPC] Registering handler for signal #0000000000000C70
+[01:14:57]: [IPC] Handle #0000000000000C70 added to the Eventhandles
+[01:14:57]: [IPC] Clearing pending signals #0000000000000CB4...
+[01:14:57]: [IPC] Registering handler for signal #0000000000000CB4
+[01:14:57]: [IPC] Handle #0000000000000CB4 added to the Eventhandles
+[01:14:57]: [IPC] Clearing pending signals #0000000000000D68...
+[01:14:57]: [IPC] Registering handler for signal #0000000000000D68
+[01:14:57]: [IPC] Handle #0000000000000D68 added to the Eventhandles
+[01:14:57]: [IPC] Clearing pending signals #0000000000000D6C...
+[01:14:57]: [IPC] Registering handler for signal #0000000000000D6C
+[01:14:57]: [IPC] Handle #0000000000000D6C added to the Eventhandles
+[01:14:57]: [IPC] Clearing pending signals #0000000000000DC8...
+[01:14:57]: [IPC] Registering handler for signal #0000000000000DC8
+[01:14:57]: [IPC] Handle #0000000000000DC8 added to the Eventhandles
+[01:14:57]: [IPC] Clearing pending signals #0000000000000DCC...
+[01:14:57]: [IPC] Clearing pending signals #0000000000000DD0...
+[01:15:03]: [IPC] Received DST_Master Starting signal !
+[01:15:03]: [IPC] Received DST_Secondary Starting signal !
+[01:15:18]: [IPC] Received DST_Master Ready signal !
+[01:15:20]: [IPC] Received DST_Secondary Ready signal !
+[01:15:20]: [Connect] Init client connection to 127.0.0.1|10999
+[01:15:20]: [Connect] PendingConnection::Reset(true)
+[01:15:20]: [Workshop] CancelDownloads for all pending downloads
+[01:15:20]: [Connect] InternalInitClient <4910953376087181748>
+[01:15:20]: [Shard] Starting shard mode as player
+[01:15:20]: [Connect] No server listing found for <UNASSIGNED_RAKNET_GUID>
+[01:15:20]: [Connect] Sending ping(s)...
+[01:15:20]: [Connect] DirectConnect Ping 127.0.0.1|10999
+[01:15:20]: [Connect] Ping response from 127.0.0.1|10999
+[01:15:20]: [Connect] Joining server from ping response...
+[01:15:20]: [Connect] Got join server response from lua
+[01:15:20]: [Workshop] ItemQuery got this many results: 50, matching: 133
+[01:15:20]: [Workshop] ModQuery got 50 results
+[01:15:20]: [Workshop] ModQuery queued to download IDs: 3771262720 3742036118 3733666701 3703272454 3670591403 3494616167 3487625569 3487273531 3485366151 3480275368 3476554880 3452907445 3439927311 3436020204 3422163939 3382938080 3361615927 3361016346 3353852416 3343873962 3342856488 3332053190 3289112324 3285344272 3255665500 3210773634 3161120380 3161119380 3161117403 3138571948 3050607025 3046680574 3044756151 3021493977 2989714781 2986194136 2979177306 2970335028 2968712975 2946486855 2928810007 2928652892 2926855182 2920845905 2906717350 2890376601 2847908822 2845410726 2845021470 2843221585
+[01:15:20]: [Workshop] ItemQuery got this many results: 50, matching: 133
+[01:15:20]: [Workshop] ModQuery got 50 results
+[01:15:20]: [Workshop] ModQuery skipping bad result: 9, ID: 2677941670
+[01:15:20]: [Workshop] ModQuery queued to download IDs: 2823458540 2813762558 2798599672 2791452067 2784715091 2774093373 2764346098 2751937554 2720256167 2713019887 2701147168 2678434617 2664453057 2640633154 2596437132 2580190251 2578151314 2571443104 2528036914 2510473186 2505341606 2384660166 2325441848 2302837868 2287303119 2260439333 2208128427 2189004162 2120828635 2115943953 2111490085 2078243581 2039181790 1998081438 1991746508 1910111177 1909182187 1852559465 1842815215 1699194522 1638724235 1595631294 1583765151 1477445131 1392778117 1378549454 1365141672 1296663404 1289779251
+[01:15:20]: [Workshop] ItemQuery got this many results: 33, matching: 133
+[01:15:20]: [Workshop] ModQuery got 33 results
+[01:15:20]: [Workshop] ModQuery queued to download IDs: 1271089343 1207269058 1185229307 1085586145 956206484 949808360 837284509 831523966 785295023 780009141 727774324 699175387 661253977 623749604 604761020 569043634 466732225 462434129 458587300 378160973 376333686 375859599 375850593 374550642 367546858 366676924 362175979 358749986 356930882 352373173 351325790 347079953 345692228
+[01:15:20]: [Workshop] ItemQuery finished all queries, moving to download phase
+[01:15:20]: [Workshop] ItemQuery finished downloading everything
+[01:15:21]: [200] Account Communication Success (13)
+[01:15:21]: [Connect] PendingConnectionDoConnect to 127.0.0.1|10999
+[01:15:21]: [Connect] DirectConnect to 127.0.0.1|10999
+[01:15:21]: Connection accepted to 127.0.0.1|10999 <1356193709484457042>
+[01:15:21]: Network external address discovered: 127.0.0.1|49578
+[01:15:21]: SendClientHandShakePacket to <1356193709484457042>
+[01:15:22]: DeserializeHandShakeServerListing
+[01:15:22]: Network tick rate: U=10(3), D=15
+[01:15:22]: Platform: 1
+[01:15:22]: Version: 740477
+[01:15:22]: [Steam] Game Connection initiated
+[01:15:22]: SendClientInventoryHandShakePacket to <1356193709484457042>
+[01:15:25]: Begin Session: 7CC7299EA9FEDC5E
+[01:15:25]: [ClientObject] Added (pre-auth) on client: guid=4910953376087181748
+[01:15:25]: [ClientObject] Received and initialized on client: guid=4910953376087181748 admin=1 self=1 name=Andrew
+[01:15:25]: [ClientObject] Added (pre-auth) on client: guid=1356193709484457042
+[01:15:25]: [ClientObject] Received and initialized on client: guid=1356193709484457042 admin=1 self=0 name=[Host]
+[01:15:25]: Done Downloading Client Object Data
+[01:15:25]: DownloadMods and temp disable	
+[01:15:25]: Downloading [1] From: server_temp
+[01:15:25]: 1 (40%) 1/1 server_temp/server_save 114000b / 284431b
+[01:15:25]: 1 (80%) 1/1 server_temp/server_save 228000b / 284431b
+[01:15:25]: 1 (100%) 1/1 server_temp/server_save 284431b / 284431b
+[01:15:25]: Download complete[1] Files: 1 Size: 284431
+[01:15:25]: Collecting garbage...
+[01:15:25]: lua_gc took 0.09 seconds
+[01:15:25]: ~ShardLuaProxy()
+[01:15:25]: ~cEventLeaderboardProxy()
+[01:15:25]: ~ItemServerLuaProxy()
+[01:15:25]: ~InventoryLuaProxy()
+[01:15:25]: ~NetworkLuaProxy()
+[01:15:25]: ~SimLuaProxy()
+[01:15:25]: Cancelling LuaQueryCallback handle [9]
+[01:15:25]: [Workshop] CancelDownloads for all pending downloads
+[01:15:26]: lua_close took 0.09 seconds
+[01:15:26]: ReleaseAll
+[01:15:26]: ReleaseAll Finished
+[01:15:26]: cGame::StartPlaying
+[01:15:26]: AppVersion::GetArchitecture() x64
+[01:15:26]: LOADING LUA
+[01:15:26]: DoLuaFile scripts/main.lua
+[01:15:26]: DoLuaFile loading buffer scripts/main.lua
+[01:15:26]: Translator:LoadPOFile - loading file: scripts/languages/chinese_s.po	
+[01:15:27]:   taskgrouplist:	default	联机版	
+[01:15:27]:   taskgrouplist:	classic	经典	
+[01:15:27]:   taskgrouplist:	cave_default	地下	
+[01:15:27]:   taskgrouplist:	lavaarena_taskset	熔炉	
+[01:15:27]:   taskgrouplist:	quagmire_taskset	暴食	
+[01:15:27]: Running main.lua
+	
+[01:15:27]: loaded modindex	
+[01:15:27]: WARNING: icon paths for mod TBankConsole (T键银行控制台) are not valid. Got icon_atlas="modicon.xml" and icon="modicon.tex".
+Please ensure that these point to valid files in your mod folder, or else comment out those lines from your modinfo.lua.	
+[01:15:27]: ModIndex: Beginning normal load sequence.
+	
+[01:15:27]: Event data unavailable: lavaarena_event_server/lavaarena_achievement_quest_defs
+[01:15:27]: LOADING LUA SUCCESS
+[01:15:27]: PlayerDeaths loaded morgue	6267	
+[01:15:27]: PlayerHistory loaded player_history (v2) len:1108	
+[01:15:27]: ServerPreferences loaded server_preferences	2	
+[01:15:27]: ConsoleScreenSettings loaded consolescreen	803	
+[01:15:27]: bloom_enabled	true	
+[01:15:27]: EnableShadeRenderer: 	true	
+[01:15:27]: OnFilesLoaded()	
+[01:15:27]: OnUpdatePurchaseStateComplete	
+[01:15:27]: Loading world: client_temp/server_save	
+[01:15:27]: Save file is at version 5.23	
+[01:15:27]: Klump load on boot started.	
+[01:15:27]: Klump files loaded: 	0	
+[01:15:27]: 	Unload FE	
+[01:15:27]: 	Unload FE done	
+[01:15:28]: 	LOAD BE	
+[01:15:36]: 	LOAD BE: done	
+[01:15:36]: OVERRIDE: setting	healthpenalty	to	always	
+[01:15:36]: OVERRIDE: setting	wanderingtrader_enabled	to	always	
+[01:15:36]: OVERRIDE: setting	lessdamagetaken	to	none	
+[01:15:36]: MiniMapComponent::AddAtlas( minimap/minimap_data1.xml )
+[01:15:36]: MiniMapComponent::AddAtlas( minimap/minimap_data2.xml )
+[01:15:36]: Loading 19 new character(s)	
+[01:15:36]: Total 19 character(s) loaded	
+[01:15:36]: World generated on build 740477 with save version: 5.23, using seed: 	
+[01:15:36]: OVERRIDE: setting	ghostenabled	to	always	
+[01:15:36]: OVERRIDE: setting	resettime	to	none	
+[01:15:36]: OVERRIDE: setting	basicresource_regrowth	to	always	
+[01:15:36]: OVERRIDE: setting	portalresurection	to	always	
+[01:15:36]: OVERRIDE: setting	spawnmode	to	fixed	
+[01:15:36]: OVERRIDE: setting	ghostsanitydrain	to	none	
+[01:15:36]: Reconstructing topology	
+[01:15:36]: 	...Sorting points	
+[01:15:36]: 	...Sorting edges	
+[01:15:36]: 	...Connecting nodes	
+[01:15:36]: 	...Validating connections	
+[01:15:36]: 	...Housekeeping	
+[01:15:36]: 	...Done!	
+[01:15:36]: Check for write access: TRUE
+[01:15:36]: Check for read access: TRUE
+[01:15:36]: Available disk space for save files: 1520624 MB
+[01:15:36]: ModIndex: Load sequence finished successfully.	
+[01:15:36]: Reset() returning
+[01:15:44]: Attempting to send resume request
+[01:15:44]: ReceiveResumeNotification
+[01:15:44]: Deserializing tile data (435 x 435)
+[01:15:44]: Serializing user: session/7CC7299EA9FEDC5E/A7LH6IPPCKUH/0000000001
